@@ -1,0 +1,3 @@
+USE actividad1;
+ALTER TABLE Venta 
+MODIFY precio FLOAT NOT NULL;
